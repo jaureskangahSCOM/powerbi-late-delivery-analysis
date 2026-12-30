@@ -4,6 +4,8 @@ A Power BI report on 180,519 order lines (65,752 orders, January 2015 to January
 
 **Main finding:** 57.3% of deliverable lines arrive late, and shipping mode is the only dimension that really explains it. Promising 2 days for First Class and 4 days for Second Class would cut the late rate to 34.1%, with no change in delivery speed.
 
+**[Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiYTVjZTViODUtNzkzNS00NTM0LWJkZjktMDRmODBmODUzY2RmIiwidCI6ImUyNDRkYTk4LWU1MTAtNDk1OC1iNzc4LTU2YTdkZGMzM2ZlNSJ9)** (in the browser, no account or installation needed)
+
 <img width="987" height="545" alt="Overview" src="https://github.com/user-attachments/assets/7b24aee1-962d-4f7f-ab8f-8a17e8033a01" />
 
 ## Key results
@@ -52,9 +54,7 @@ Definitions, exclusions and limitations.
 - **Power Query** cleans the data: date conversion, duplicate removal, exclusion flags. Personal columns are dropped before loading.
 - **Data model:** one `Deliveries` table linked to a `Dates` table, plus small disconnected tables for the simulator and comparisons.
 - **DAX:** 32 measures, including the simulation and the late rate spread by dimension.
-- **Format:** Power BI Project (PBIP), so the model and report are readable as text files.
-
-The simulator measure is in [`_Measures.tmdl`](DataCoSupplyChain.SemanticModel/definition/tables/_Measures.tmdl), under `Simulated Late Rate`.
+- **Format:** Power BI Project (PBIP).
 
 ## Method and limitations
 
@@ -64,11 +64,8 @@ The simulator measure is in [`_Measures.tmdl`](DataCoSupplyChain.SemanticModel/d
 - **Line volumes change in October 2017,** when orders go from about 3 lines each to 1.
 - The simulator assumes that customers and operations behave the same under a different promise.
 
-## Open the report
+## Explore the report
 
-The data is not included because the source file contains personal fields.
+**[Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiYTVjZTViODUtNzkzNS00NTM0LWJkZjktMDRmODBmODUzY2RmIiwidCI6ImUyNDRkYTk4LWU1MTAtNDk1OC1iNzc4LTU2YTdkZGMzM2ZlNSJ9)**, then try the **Promise Simulator** page: pick a promise for each shipping mode and the late rate updates.
 
-1. Download the *DataCo Smart Supply Chain* dataset from Kaggle and keep the file name `DataCoSupplyChainDataset.csv`.
-2. Open `DataCoSupplyChain-EN.pbip` in a recent version of Power BI Desktop.
-3. Go to **Transform data > Edit parameters** and set `CsvPath` to the full path of your CSV file.
-4. Select **Refresh**.
+The report model and the source data are not in this repository. The source file contains personal fields; it is available on Kaggle as *DataCo Smart Supply Chain*.
