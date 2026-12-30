@@ -59,7 +59,7 @@ The simulator measure is in [`_Measures.tmdl`](DataCoSupplyChain.SemanticModel/d
 ## Method and limitations
 
 - A line is **late** when actual days exceed promised days.
-- **Excluded:** suspected fraud and canceled orders (7,754 lines, 4.3%). Counting them gives a late rate of 54.8% instead of 57.3%, so the conclusion holds.
+- **Excluded:** suspected fraud and canceled orders (7,754 lines, 4.3%). Including them with the same definition leaves the late rate at 57.3%. Counting them all as not late would give 54.8%. The conclusion holds either way.
 - **The data is probably synthetic.** Late rates are almost identical across markets and segments, which is unusual in real operations. The conclusions apply to this exercise, not to a real company.
 - **Line volumes change in October 2017,** when orders go from about 3 lines each to 1.
 - The simulator assumes that customers and operations behave the same under a different promise.
