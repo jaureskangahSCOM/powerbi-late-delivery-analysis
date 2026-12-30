@@ -6,6 +6,8 @@ A Power BI report on 180,519 order lines (65,752 orders, January 2015 to January
 
 ![Overview page](images/01-overview.png)
 
+<img width="987" height="545" alt="Overview" src="https://github.com/user-attachments/assets/7b24aee1-962d-4f7f-ab8f-8a17e8033a01" />
+
 ## Key results
 
 | Shipping mode | Promised days | Average actual days | Late rate |
@@ -32,20 +34,28 @@ Compares promised and actual days for each shipping mode.
 
 ![Promise vs Reality page](images/02-promise-vs-reality.png)
 
+<img width="989" height="551" alt="Promise vs Reality" src="https://github.com/user-attachments/assets/a879f858-3512-4d89-a95e-6bcea14ef176" />
+
 ### 3. Causes
 Tests whether region, category, department, payment type, market or segment explains late deliveries.
 
 ![Causes page](images/03-causes.png)
+
+<img width="989" height="550" alt="Causes" src="https://github.com/user-attachments/assets/f5b06925-0df9-4808-8cac-79dfc0f6f2b6" />
 
 ### 4. Promise Simulator
 Choose a promise for each mode and see the late rate it would have given on observed delivery times.
 
 ![Promise Simulator page](images/04-promise-simulator.png)
 
+<img width="995" height="550" alt="Promise Simulator" src="https://github.com/user-attachments/assets/56112551-87f3-4fcf-9f51-5bb1a45e1cd8" />
+
 ### 5. Methodology Notes
 Definitions, exclusions and limitations.
 
 ![Methodology Notes page](images/05-methodology-notes.png)
+
+<img width="995" height="551" alt="Methodology Notes" src="https://github.com/user-attachments/assets/f3c4d0b1-9459-4baa-9adc-e1a29a478a95" />
 
 ## How it is built
 
